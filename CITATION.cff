@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "End-to-End ML System for Hospital Readmission Risk Prediction"
+abstract: "Open-source MLOps reference pipeline predicting 30-day hospital readmission risk for diabetic patients (UCI Diabetes 130-US Hospitals dataset), with scikit-learn, FastAPI, Docker, tests and monitoring. Research and education use only; not a medical device."
+type: software
+authors:
+  - family-names: "Mghari"
+    given-names: "Ziyad"
+repository-code: "https://github.com/Ziyad-Mghari/End-to-End-ML-System-for-Hospital-Readmission-Risk-Prediction"
+url: "https://github.com/khemegha/End-to-End-ML-System-for-Hospital-Readmission-Risk-Prediction"
+keywords:
+  - hospital readmission
+  - readmission risk prediction
+  - clinical decision support
+  - healthcare machine learning
+  - medical AI
+  - MLOps
+  - FastAPI
+  - Docker

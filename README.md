@@ -1,5 +1,48 @@
 # End-to-End ML System for Hospital Readmission Risk Prediction
 
+**Open-source MLOps reference pipeline that predicts the risk of 30-day hospital readmission for diabetic patients — from raw clinical data to a monitored FastAPI service in Docker.**
+
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-pipeline-F7931E?logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-REST%20API-009688?logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)
+![Pytest](https://img.shields.io/badge/tests-pytest-0A9EDC?logo=pytest&logoColor=white)
+![Dataset](https://img.shields.io/badge/dataset-UCI%20Diabetes%20130--US%20Hospitals-6B2FA0)
+![Domain](https://img.shields.io/badge/domain-healthcare%20AI-D6247A)
+
+> ⚠️ **Medical disclaimer — research and education use only.**
+> This project is **not a medical device** and has not been clinically validated. Its outputs must not be used to make diagnostic or treatment decisions for real patients. It is trained on a public, de-identified dataset (US hospitals, 1999–2008); no real patient data is stored in this repository.
+
+## Who is this for?
+
+| Audience | What you get |
+|---|---|
+| **Hospitals, care-coordination & quality teams** | A transparent example of how a 30-day readmission risk score is built, evaluated and served — useful to discuss discharge planning, follow-up prioritisation and readmission-reduction programmes. |
+| **Clinical data scientists & health-data teams** | A reproducible baseline on imbalanced clinical tabular data, with model comparison and **recall-oriented threshold tuning** (missing a high-risk patient costs more than a false alert). |
+| **ML engineers & developers** | A production-style template: scikit-learn `Pipeline`, FastAPI `/predict` endpoint, Docker image, Pytest suite, prediction logging and a monitoring summary endpoint. |
+
+## Quickstart (5 minutes)
+
+```bash
+pip install -r requirements.txt
+# place diabetic_data.csv and IDS_mapping.csv in data/raw/
+python src/train.py
+docker build -t hospital-readmission-api .
+docker run --rm -p 8000:8000 hospital-readmission-api
+# then open http://127.0.0.1:8000/docs
+```
+
+## Responsible AI notes
+
+* **Performance is a baseline**: ROC-AUC ≈ 0.67 (see *Model Results* below) — typical of readmission models on this dataset, and not sufficient for unsupervised clinical use.
+* **External validity**: data come from US hospitals (1999–2008); coding practices and care pathways differ in other countries and periods. Any local use requires re-training and validation on local data.
+* **Calibration and fairness** (age, sex, race subgroups) are not yet evaluated — listed in *Next Steps*.
+* For clinical prediction research, reporting should follow the **TRIPOD+AI** guideline: https://www.tripod-statement.org
+
+Dataset: [Diabetes 130-US Hospitals for Years 1999–2008 — UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008)
+
+**Keywords:** hospital readmission · 30-day readmission · readmission risk prediction · clinical decision support · healthcare machine learning · medical AI · diabetes · EHR tabular data · imbalanced classification · MLOps · FastAPI · Docker · model monitoring
+
 End-to-end machine learning project for predicting hospital readmission risk using clinical tabular data.
 
 The objective is to predict whether a diabetic patient is at risk of being readmitted to the hospital within 30 days.
@@ -543,5 +586,16 @@ Possible next improvements include:
 * adding GitHub Actions for continuous testing
 * deploying the API online
 
+---
 
-Initial README
+## Contributing
+
+Issues and pull requests are welcome — in particular on calibration, fairness analysis, explainability (SHAP) and CI with GitHub Actions. Clinicians' feedback on the use case and thresholds is especially valuable.
+
+## Citation
+
+If you use this project in research or teaching, please cite it using the metadata in [`CITATION.cff`](CITATION.cff) (GitHub button **"Cite this repository"**).
+
+## Credits
+
+Original author: **[Ziyad Mghari](https://github.com/Ziyad-Mghari)** — original repository: https://github.com/Ziyad-Mghari/End-to-End-ML-System-for-Hospital-Readmission-Risk-Prediction
