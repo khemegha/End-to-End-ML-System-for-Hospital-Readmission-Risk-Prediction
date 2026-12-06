@@ -598,4 +598,8 @@ If you use this project in research or teaching, please cite it using the metada
 
 ## Credits
 
-Original author: **[Ziyad Mghari](https://github.com/Ziyad-Mghari)** — original repository: https://github.com/Ziyad-Mghari/End-to-End-ML-System-for-Hospital-Readmission-Risk-Prediction
+Original author: **Ziyad M'ghari (Ziyad Mghari)** — Data Science & Machine Learning, M1 Mathematics & Statistical Learning, Université Paris-Saclay.
+
+* LinkedIn: https://www.linkedin.com/in/ziyad-m%E2%80%99ghari-37aa0627a/
+* GitHub: https://github.com/Ziyad-Mghari
+* Original repository: https://github.com/Ziyad-Mghari/End-to-End-ML-System-for-Hospital-Readmission-Risk-Prediction
