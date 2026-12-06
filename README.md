@@ -43,6 +43,12 @@ Dataset: [Diabetes 130-US Hospitals for Years 1999–2008 — UCI Machine Learni
 
 **Keywords:** hospital readmission · 30-day readmission · readmission risk prediction · clinical decision support · healthcare machine learning · medical AI · diabetes · EHR tabular data · imbalanced classification · MLOps · FastAPI · Docker · model monitoring
 
+### 🇫🇷 En bref
+
+Système de **machine learning** de bout en bout qui prédit le **risque de réadmission hospitalière à 30 jours** de patients diabétiques (données de 130 hôpitaux américains) : préparation des données, comparaison de modèles, ajustement du seuil pour mieux détecter les patients à risque, **API FastAPI**, **Docker**, tests et monitoring. Projet de recherche et d'enseignement — **pas un dispositif médical**.
+
+**Mots-clés :** machine learning · apprentissage automatique · IA médicale · IA en santé · hôpital · réadmission hospitalière · prédiction du risque · aide à la décision clinique · data science santé · diabète · MLOps · Python
+
 End-to-end machine learning project for predicting hospital readmission risk using clinical tabular data.
 
 The objective is to predict whether a diabetic patient is at risk of being readmitted to the hospital within 30 days.
